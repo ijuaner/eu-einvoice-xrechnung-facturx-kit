@@ -3,7 +3,7 @@
 Zero-dependency **Node.js** & **Python** offline command-line utilities, compliance checklists, and synthetic sample invoices for European **EN 16931** electronic invoicing (**XRechnung 3.0**, **ZUGFeRD 2.3**, and **Factur-X 1.0**).
 
 > **Prefer a visual browser viewer, compliance PDF report, or plain-PDF to ZUGFeRD / Factur-X converter with zero file uploads?**
-> Try **[FacturSeal](https://facturseal.newideas.cc?utm_source=github)** — 100% local in-browser e-invoice reader, checker, and converter in English, [Deutsch](https://facturseal.newideas.cc/de/?utm_source=github), and [Français](https://facturseal.newideas.cc/fr/?utm_source=github).
+> Try **[FacturSeal](https://facturseal.newideas.cc?utm_source=github)** — 100% local in-browser e-invoice reader, checker, and converter in English, [Deutsch](https://facturseal.newideas.cc/de/?utm_source=github), and [Français](https://facturseal.newideas.cc/fr/?utm_source=github), or install the free browser extension for [Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/aaggllpckkihoipoocnaljigldlhilil) and [Firefox](https://addons.mozilla.org/en-US/firefox/addon/facturseal-e-invoice-viewer/).
 
 ---
 
